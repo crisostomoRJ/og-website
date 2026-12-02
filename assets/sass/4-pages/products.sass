@@ -1,0 +1,154 @@
+.section-product
+  min-height: 100vh
+  background: url(../img/main-bg.png) center center no-repeat
+  background-size: cover
+  padding: 100px 0px
+
+  .title
+    margin-bottom: 80px
+
+  .products-ul
+    list-style: none
+    padding: 0px
+    margin: 0px
+    display: flex
+    align-items: center
+    padding: 100px 0px
+    justify-content: center
+
+    li
+      .product-card
+        width: 350px
+        height: 375px
+        background: red
+        display: block
+        position: relative
+        border-radius: 10px 10px 0px 0px
+        margin: 0px 15px
+
+        .product-img-container
+          position: absolute
+          left: 0
+          right: 0
+          bottom: 0
+          overflow: hidden
+          top: -50px
+
+          img
+            position: absolute
+            left: 0
+            right: 0
+            bottom: 0
+            margin: auto
+            width: 100%
+
+        &.product-card-1
+          background: linear-gradient(180deg, #2E2C3E 0%, #000000 100%)
+
+          .product-img-container img
+            width: 83%
+            bottom: -35px
+
+        &.product-card-2
+          background: linear-gradient(180deg, #262841 0%, #000000 100%)
+
+          .product-img-container img
+            width: 94%
+            bottom: initial
+            top: 43px
+
+        &.product-card-3
+          background: linear-gradient(180deg, #2C344C 0%, #000000 100%)
+
+          .product-img-container img
+            width: 93%
+            bottom: initial
+            top: 28px
+
+        &.product-card-4
+          background: linear-gradient(180deg, #1E474D 0%, #000000 100%)
+
+          .product-img-container img
+            width: 88%
+            bottom: initial
+            top: 0
+
+
+        span
+          position: absolute
+          left: 0
+          right: 0
+          bottom: 25px
+          background: rgb(255 255 255 / 25%)
+          text-align: center
+          line-height: 55px
+          display: block
+          color: #FFFFFF
+          font-size: 20px
+          font-weight: 600
+          text-shadow: 0px 2px 3px rgb(0 0 0 / 75%)
+          transition: all 300ms ease-in-out
+
+          &::after,&::before
+            content: ""
+            width: 0%
+            height: 4px
+            background: #D4D6EF
+            position: absolute  
+            left: 0 
+            top: 0  
+            transition: all 300ms ease-in-out
+
+          &::before
+            left: initial
+            top: initial
+            bottom: 0
+            right: 0
+
+        &:hover
+          span
+            background: rgb(0 0 0 / 25%)
+
+            &::after, &::before
+              width: 100%
+              
+
+.section-wl
+  min-height: 100vh
+  background: url(../img/main-bg.png) center center no-repeat
+  background-size: cover
+  padding: 200px 0px 100px
+
+  .title
+    margin-bottom: 100px
+
+  .wl-center
+    display: flex
+    align-items: center
+    justify-content: center
+
+    .wl-right
+      ul
+        list-style: none
+        padding: 0px
+        margin: 0px
+        max-width: 763px
+
+        li
+          > div
+            display: flex
+            align-items: center
+            margin: 20px 0px
+
+            div
+
+              h5
+                color: #7EBFFF
+                margin-bottom: 10px
+
+              p
+                margin: 0px
+                color: #FFFFFF
+
+            img
+              margin-right: 30px

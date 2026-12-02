@@ -1,0 +1,1086 @@
+[
+	{
+		"id": "nav0",
+		"english": "Home",
+		"chinese": "首页"
+	},
+    {
+		"id": "nav1",
+		"english": "Products",
+		"chinese": "产品"
+	},
+    {
+		"id": "nav2",
+		"english": "Services",
+		"chinese": "服务"
+	},
+    {
+		"id": "nav3",
+		"english": "Promotions",
+		"chinese": "活动"
+	},
+    {
+		"id": "nav4",
+		"english": "Articles",
+		"chinese": "新闻"
+	},
+    {
+		"id": "nav5",
+		"english": "Contact Us",
+		"chinese": "联系我们"
+	},
+    {
+		"id": "nav6",
+		"english": "Template",
+		"chinese": "Template"
+	},
+    {
+		"id": "nav7",
+		"english": "Live Game",
+		"chinese": "真人游戏"
+	},
+    {
+		"id": "nav8",
+		"english": "White Label",
+		"chinese": "包网"
+	},
+    {
+		"id": "nav9",
+		"english": "API Intergration",
+		"chinese": "API 对接"
+	},
+    {
+		"id": "nav10",
+		"english": "Custom Studios",
+		"chinese": "客制大厅"
+	},
+    {
+		"id": "nav11",
+		"english": "Email",
+		"chinese": "邮箱"
+	},
+    {
+		"id": "nav12",
+		"english": "Line",
+		"chinese": "Line"
+	},
+    {
+		"id": "nav13",
+		"english": "Telegram",
+		"chinese": "纸飞机"
+	},
+    {
+		"id": "nav14",
+		"english": "Skype",
+		"chinese": "Skype"
+	},
+    {
+		"id": "nav15",
+		"english": "Wechat",
+		"chinese": "微信"
+	},
+    {
+		"id": "landingText1",
+		"english": "<span class='yellow-box'>PLAY</span> WITH MILLIONS OF PLAYERS!",
+		"chinese": "<span class='yellow-box'>与百万</span> 玩家一起游戏！"
+	},
+    {
+		"id": "landingText2",
+		"english": "An eminent online gaming platform",
+		"chinese": "著名的线上游戏平台"
+	},
+    {
+		"id": "landingText3",
+		"english": "PLAY NOW",
+		"chinese": "立即试玩"
+	},
+    {
+		"id": "productText1",
+		"english": "PRODUCTS",
+		"chinese": "产品"
+	},
+    {
+		"id": "productText2",
+		"english": "LIVE GAME >",
+		"chinese": "真人游戏>"
+	},
+    {
+		"id": "productText3",
+		"english": "WHITE LABEL >",
+		"chinese": "包网>"
+	},
+    {
+		"id": "productText4",
+		"english": "API INTEGRATION >",
+		"chinese": "API 对接>"
+	},
+    {
+		"id": "productText5",
+		"english": "CUSTOM STUDIO >",
+		"chinese": "客制大厅>"
+	},
+    {
+		"id": "servicesText1",
+		"english": "SERVICES",
+		"chinese": "服务"	
+	},
+    {
+		"id": "servicesText2",
+		"english": "Access API 24/7",
+		"chinese": "24/7 API 访问"
+	},
+    {
+		"id": "servicesText3",
+		"english": "The integration of OG live casino products to the user end can be integrated into the customer's existing platform through API.",
+		"chinese": "OG真人视讯产品可通过 API 对接到您现有的平台。"
+	},
+    {
+		"id": "servicesText4",
+		"english": "Operator Access 24/7",
+		"chinese": "24/7 运营"
+	},
+    {
+		"id": "servicesText5",
+		"english": "24/7 access guarantees the stable operation of the operator services throughout the year.",	
+		"chinese": "24/7 保证全年稳定运营。"
+	},
+    {
+		"id": "servicesText6",
+		"english": "Business Service",
+		"chinese": "商业服务"
+	},
+    {
+		"id": "servicesText7",
+		"english": "Provide customized game hall services according to customer requirements and tailor-made unique game hall.",
+		"chinese": "根据客户要求提供客制大厅服务，量身定制独特的游戏大厅。"
+	},
+    {
+		"id": "servicesText8",
+		"english": "Website Development",	
+		"chinese": "网站开发"
+	},
+    {
+		"id": "servicesText9",
+		"english": "Provide customers with a complete website package solution. OG will simplify the constructionn steps. You do not need to worry about where to start to design the visual and layout.",
+		"chinese": "提供客户完整的网站架构方案，将简化网站架设步骤，无需担心设计视觉与布局。"
+	},
+    {
+		"id": "servicesText10",
+		"english": "Multi Language",
+		"chinese": "多种语言"
+	},
+    {
+		"id": "servicesText11",
+		"english": "Global play, multi-language support.",
+		"chinese": "支持全球市场与多种语言。"
+	},
+    {
+		"id": "promotionText1",
+		"english": "PROMOTIONS",
+		"chinese": "活动"
+	},
+    {
+		"id": "promotionText2",
+		"english": "A new generation of OG plus is coming! We hope to provide excellent user experience for our players. To celebrate this special moment, we have prepared a series of promotional activities.",
+		"chinese": "新一代 OG 来临！为了提供玩家更好的体验，同时庆祝这个特殊的时刻，我们准备了一系列促销活动。"
+	},
+    {
+		"id": "promotionText3",
+		"english": "View All",
+		"chinese": "查看全部"
+	},
+    {
+		"id": "promotionText4",
+		"english": "Fortune Roulette",
+		"chinese": "鸿运轮盘"
+	},
+    {
+		"id": "promotionText5",
+		"english": "7/1 - 7/28 Every Wed, Fri, Sun 00:00 - 23:59",
+		"chinese": "7/1 - 7/28 每周三、五、日 00:00 - 23:59"
+	},
+    {
+		"id": "promotionText6",
+		"english": "Harvest 888",
+		"chinese": "鸿运 888"
+	},
+    {
+		"id": "promotionText7",
+		"english": "7/1 - 7/28 Every Tue, Thurs, Sat 00:00 - 23:59",
+		"chinese": "7/1 - 7/28 每周二、周四、周六 00:00 - 23:59"
+	},
+    {
+		"id": "promotionText8",
+		"english": "Baccarat Hour",
+		"chinese": "天生赢家"
+	},
+    {
+		"id": "promotionText9",
+		"english": "8/1 - 8/28 Every Wed, Fri, Sun 00:00 - 23:59",
+		"chinese": "8/1 - 8/28 每周三、五、日 00:00 - 23:59"
+	},
+    {
+		"id": "promotionText10",
+		"english": "Dragon Vs Tiger",
+		"chinese": "龙争虎斗"
+	},
+    {
+		"id": "promotionText11",
+		"english": "9/1 - 9/28 Every Wed, Fri, Sun 00:00 - 23:59",
+		"chinese": "9/1 - 9/28 每周三、五、日 00:00 - 23:59"
+	},
+    {
+		"id": "promotionText12",
+		"english": "The King",
+		"chinese": "王者称霸"
+	},
+    {
+		"id": "promotionText13",
+		"english": "9/1 - 9/28 Every Tue, Thurs, Sat 00:00 - 23:59",
+		"chinese": "9/1 - 9/28 每周二、周四、周六 00:00 - 23:59"
+	},
+    {
+		"id": "promotionText14",
+		"english": "King of Lucky",
+		"chinese": "幸运之王"
+	},
+    {
+		"id": "promotionText15",
+		"english": "7/1 - 7/28 Every Wed, Fri, Sun 00:00 - 23:59",
+		"chinese": "7/1 - 7/28 每周三、五、日 00:00 - 23:59"
+	},
+    {
+		"id": "newsText1",
+		"english": "ARTICLES",
+		"chinese": "新闻"
+	},
+    {
+		"id": "newsText2",
+		"english": "VIEW ALL",
+		"chinese": "VIEW ALL"
+	},
+    {
+		"id": "newsText3",
+		"english": "Oriental Game | Philippine Asian Gaming Expo 2019",
+		"chinese": "东方游戏 | 菲律宾亚洲博彩展览会 2019"
+	},
+    {
+		"id": "newsText4",
+		"english": "was a very successful event for the iGaming industry.",
+		"chinese": "对线上游戏行业来说是一次非常成功地活动。"
+	},
+    {
+		"id": "newsText5",
+		"english": "OUR PARTNERS",
+		"chinese": "合作伙伴"
+	},
+    {
+		"id": "newsText6",
+		"english": "Industy leader in Asia for iGaming and trusted by the biggest game providers.",
+		"chinese": "亚洲地区线上游戏行业的领导者且为深受信赖的游戏供应商。"
+	},
+    {
+		"id": "contactText1",
+		"english": "CONTACT US",
+		"chinese": "联系我们"
+	},
+    {
+		"id": "contactText2",
+		"english": "What is your brand name?",
+		"chinese": "您的品牌名称为何？"
+	},
+    {
+		"id": "contactText3",
+		"english": "Remarks",
+		"chinese": "备注"
+	},
+    {
+		"id": "contactText4",
+		"english": "Email / Wechat / TG",
+		"chinese": "联系邮箱"
+	},
+    {
+		"id": "contactText5",
+		"english": "Email",
+		"chinese": "邮箱"
+	},
+    {
+		"id": "contactText6",
+		"english": "Line",
+		"chinese": "Line"
+	},
+    {
+		"id": "contactText7",
+		"english": "Telegram",
+		"chinese": "纸飞机"
+	},
+    {
+		"id": "contactText8",
+		"english": "Skype",
+		"chinese": "Skype"
+	},
+    {
+		"id": "contactText9",
+		"english": "Wechat",
+		"chinese": "微信"
+	},
+    {
+		"id": "submit_form",
+		"english": "Submit",
+		"chinese": "提交"
+	},
+    {
+		"id": "contactBrandName",
+		"english": "(Option)",
+		"chinese": "选填"
+	},
+    {
+		"id": "ContactRemarks",
+		"english": "(Option)",
+		"chinese": "选填"
+	},
+    {
+		"id": "ContactEmail",
+		"english": "",
+		"chinese": ""
+	},
+    {
+		"id": "ContactMessage",
+		"english": "Enter Message",
+		"chinese": "Enter Message"
+	},
+    {
+		"id": "footerText1",
+		"english": "© ALL RIGHT RESERVED. | Privacy Policy",
+		"chinese": "© 版权所有 | 隐私政策"
+	},
+    {
+		"id": "csText1",
+		"english": "CUSTOMIZED STUDIO",
+		"chinese": "CUSTOMIZED STUDIO"
+	},
+    {
+		"id": "csText2",
+		"english": "General<br>management",
+		"chinese": "General<br>management"
+	},
+    {
+		"id": "csText3",
+		"english": "Studio<br>Technology",
+		"chinese": "Studio<br>Technology"
+	},
+    {
+		"id": "csText4",
+		"english": "Operation<br>Management",
+		"chinese": "Operation<br>Management"
+	},
+    {
+		"id": "csText5",
+		"english": "Platform<br>Management",
+		"chinese": "Platform<br>Management"
+	},
+    {
+		"id": "csText6",
+		"english": "Live Games<br>Development",
+		"chinese": "Live Games<br>Development"
+	},
+    {
+		"id": "csText7",
+		"english": "24/7 Customer<br>Service",
+		"chinese": "24/7 Customer<br>Service"
+	},
+    {
+		"id": "csText8",
+		"english": "Operator",
+		"chinese": "Operator"
+	},
+    {
+		"id": "csText9",
+		"english": "Software",
+		"chinese": "Software"
+	},
+    {
+		"id": "csText10",
+		"english": "Platform",
+		"chinese": "Platform"
+	},
+    {
+		"id": "csText11",
+		"english": "Data",
+		"chinese": "Data"
+	},
+    {
+		"id": "apiText1",
+		"english": "API INTEGRATION",
+		"chinese": "API INTEGRATION"
+	},
+    {
+		"id": "apiText2",
+		"english": "<span class='blue-text'>Single Aggregated. Single integration. Seamless Wallet and Transfer Wallet. Boundless Opportunities.</span><br>Cost-effective end-to-end platform solution to build your own customized online casino brand built for the Asian market and Grow your Gaming Revenue.",
+		"chinese": "<span class='blue-text'>Single Aggregated. Single integration. Seamless Wallet and Transfer Wallet. Boundless Opportunities.</span><br>Cost-effective end-to-end platform solution to build your own customized online casino brand built for the Asian market and Grow your Gaming Revenue."
+	},
+    {
+		"id": "apiText3",
+		"english": "Single Aggregated Back Office",
+		"chinese": "Single Aggregated Back Office"
+	},
+    {
+		"id": "apiText4",
+		"english": "Access gathered data, statistics, and reports from all of our game providers conveniently under one back office.",
+		"chinese": "Access gathered data, statistics, and reports from all of our game providers conveniently under one back office."
+	},
+    {
+		"id": "apiText5",
+		"english": "One Time Integration",
+		"chinese": "One Time Integration"
+	},
+    {
+		"id": "apiText6",
+		"english": "Our latest technology allows for a convenient one-time single API integration for all of our production portfolio.",
+		"chinese": "Our latest technology allows for a convenient one-time single API integration for all of our production portfolio."
+	},
+    {
+		"id": "apiText7",
+		"english": "API Seamless Integration",
+		"chinese": "API Seamless Integration"
+	},
+    {
+		"id": "apiText8",
+		"english": "From sports API to Odds feed, our comprehensive compatibility makes it possible for customers to quickly enjoy the most powerful OG platform.",
+		"chinese": "From sports API to Odds feed, our comprehensive compatibility makes it possible for customers to quickly enjoy the most powerful OG platform."
+	},
+    {
+		"id": "apiText9",
+		"english": "Transfer Wallet",
+		"chinese": "Transfer Wallet"
+	},
+    {
+		"id": "apiText10",
+		"english": "By identifying players, measuring bets and monitoring data, we provide the most immediate risk control. A strong risk control team maintains competitive odds 24 hours a day year-round.",
+		"chinese": "By identifying players, measuring bets and monitoring data, we provide the most immediate risk control. A strong risk control team maintains competitive odds 24 hours a day year-round."
+	},
+    {
+		"id": "apiText11",
+		"english": "Seamless Wallet",
+		"chinese": "Seamless Wallet"
+	},
+    {
+		"id": "apiText12",
+		"english": "With a single wallet, players no longer need to transfer money to the platform, and instead can play directly without any limitation.",
+		"chinese": "With a single wallet, players no longer need to transfer money to the platform, and instead can play directly without any limitation."
+	},
+    {
+		"id": "apiText13",
+		"english": "Customized Just For You",
+		"chinese": "Customized Just For You"
+	},
+    {
+		"id": "apiText14",
+		"english": "Flexible customization. The newly developed \"Theme Builder\" allows you to easily customize a unique \"Mobile lobby\", thereby creating your own website with minimal effort.",
+		"chinese": "Flexible customization. The newly developed \"Theme Builder\" allows you to easily customize a unique \"Mobile lobby\", thereby creating your own website with minimal effort."
+	},
+    {
+		"id": "apiText15",
+		"english": "API SERVICE",
+		"chinese": "API SERVICE"
+	},
+    {
+		"id": "apiText16",
+		"english": "API<span>SERVICE</span>",
+		"chinese": "API<span>SERVICE</span>"
+	},
+    {
+		"id": "apiText17",
+		"english": "Professional Service",
+		"chinese": "Professional Service"
+	},
+    {
+		"id": "apiText18",
+		"english": "OG platform provides Developer Center with all the <br>information you need during integration. <br>There is also Technical Service team at your <br>side to provide professional service.",
+		"chinese": "OG platform provides Developer Center with all the <br>information you need during integration. <br>There is also Technical Service team at your <br>side to provide professional service."
+	},
+    {
+		"id": "apiText19",
+		"english": "Quick Launch",
+		"chinese": "Quick Launch"
+	},
+    {
+		"id": "apiText20",
+		"english": "It's easily to launch by integrating <br>5 mainly API methods.",
+		"chinese": "It's easily to launch by integrating <br>5 mainly API methods."
+	},
+    {
+		"id": "apiText21",
+		"english": "Multiple Wallet Mode",
+		"chinese": "Multiple Wallet Mode"
+	},
+    {
+		"id": "apiText22",
+		"english": "Choose Transfer wallet and <br>Single wallet your own.",
+		"chinese": "Choose Transfer wallet and <br>Single wallet your own."
+	},
+    {
+		"id": "apiText23",
+		"english": "Immediate Data",
+		"chinese": "Immediate Data"
+	},
+    {
+		"id": "apiText24",
+		"english": "Get data immediately without delay.",
+		"chinese": "Get data immediately without delay."
+	},
+    {
+		"id": "apiText25",
+		"english": "Security",
+		"chinese": "Security"
+	},
+    {
+		"id": "apiText26",
+		"english": "Save the cost of purchasing the domain and <br>certificate. Disperse the risk of domain <br>names being blocked or hacked.",
+		"chinese": "Save the cost of purchasing the domain and <br>certificate. Disperse the risk of domain <br>names being blocked or hacked."
+	},
+    {
+		"id": "apiText27",
+		"english": "Flexible Integration",
+		"chinese": "Flexible Integration"
+	},
+    {
+		"id": "apiText28",
+		"english": "Our data is abundant. There are more than 20 API <br>methods to provide you data for flexible use.",
+		"chinese": "Our data is abundant. There are more than 20 API <br>methods to provide you data for flexible use."
+	},
+    {
+		"id": "wlText1",
+		"english": "The OG White Label provides high-quality game products and one-stop cooperation services. From live to sports and e-sports, electronic games, fishing, chess and card games and lottery, to meet player’s diverse gaming experience needs.",
+		"chinese": "The OG White Label provides high-quality game products and one-stop cooperation services. From live to sports and e-sports, electronic games, fishing, chess and card games and lottery, to meet player’s diverse gaming experience needs."
+	},
+    {
+		"id": "wlText2",
+		"english": "Visit Now",
+		"chinese": "Visit Now"
+	},
+    {
+		"id": "wlText3",
+		"english": "Templates",
+		"chinese": "Templates"
+	},
+    {
+		"id": "wlText4",
+		"english": "Dedicated Server",
+		"chinese": "Dedicated Server"
+	},
+    {
+		"id": "wlText5",
+		"english": "Custom Web Design",
+		"chinese": "Custom Web Design"
+	},
+    {
+		"id": "wlText6",
+		"english": "Automatic <br>Balance Conversion",
+		"chinese": "Automatic <br>Balance Conversion"
+	},
+    {
+		"id": "wlText7",
+		"english": "Quick Setup for <br>Promotional and Rebates",
+		"chinese": "Quick Setup for <br>Promotional and Rebates"
+	},
+    {
+		"id": "wlText8",
+		"english": "Third-party <br>Fast Automatic <br>Payment Function",
+		"chinese": "Third-party <br>Fast Automatic <br>Payment Function"
+	},
+    {
+		"id": "wlText9",
+		"english": "More than 2,000 <br>Games Available",
+		"chinese": "More than 2,000 <br>Games Available"
+	},
+    {
+		"id": "wlText10",
+		"english": "Simple and Practical <br>Background Management System",
+		"chinese": "Simple and Practical <br>Background Management System"
+	},
+    {
+		"id": "wlText11",
+		"english": "Background Login Permission <br>Information Security Check",
+		"chinese": "Background Login Permission <br>Information Security Check"
+	},
+    {
+		"id": "liveText1",
+		"english": "OG LIVE GAME",
+		"chinese": "OG LIVE GAME"
+	},
+    {
+		"id": "liveText2",
+		"english": "Multiple front-end docking options",
+		"chinese": "Multiple front-end docking options"
+	},
+    {
+		"id": "liveText3",
+		"english": "Multiple currency support",
+		"chinese": "Multiple currency support"
+	},
+    {
+		"id": "liveText4",
+		"english": "Seamless wallet system",
+		"chinese": "Seamless wallet system"
+	},
+    {
+		"id": "liveText5",
+		"english": "Multi-lingual live dealers",
+		"chinese": "Multi-lingual live dealers"
+	},
+    {
+		"id": "game1Text1",
+		"english": "BACCARAT",
+		"chinese": "BACCARAT"
+	},
+    {
+		"id": "game1Text2",
+		"english": "Baccarat is one of the oldest and most popular games in casinos all over the world. It is especially popular among high rollers and asian gamblers. Although the game seems serious and elegant, it is one of the easiest games to master. Based in our flagship studio in Romania, this game offers excitement and joys of the popular casino games to your players.",
+		"chinese": "Baccarat is one of the oldest and most popular games in casinos all over the world. It is especially popular among high rollers and asian gamblers. Although the game seems serious and elegant, it is one of the easiest games to master. Based in our flagship studio in Romania, this game offers excitement and joys of the popular casino games to your players."
+	},
+    {
+		"id": "game1Text3",
+		"english": "Bet options & Payouts",
+		"chinese": "Bet options & Payouts"
+	},
+    {
+		"id": "game1Text4",
+		"english": "Standard bet options",
+		"chinese": "Standard bet options"
+	},
+    {
+		"id": "game1Text5",
+		"english": "Player",
+		"chinese": "Player"
+	},
+    {
+		"id": "game1Text6",
+		"english": "Tie",
+		"chinese": "Tie"
+	},
+    {
+		"id": "game1Text7",
+		"english": "Banker",
+		"chinese": "Banker"
+	},
+    {
+		"id": "game1Text8",
+		"english": "Side bets",
+		"chinese": "Side bets"
+	},
+    {
+		"id": "game1Text9",
+		"english": "Player Pair",
+		"chinese": "Player Pair"
+	},
+    {
+		"id": "game1Text10",
+		"english": "Banker Pair",
+		"chinese": "Banker Pair"
+	},
+    {
+		"id": "game1Text11",
+		"english": "Big",
+		"chinese": "Big"
+	},
+    {
+		"id": "game1Text12",
+		"english": "Small",
+		"chinese": "Small"
+	},
+    {
+		"id": "game1Text13",
+		"english": "Perfect Pair",
+		"chinese": "Perfect Pair"
+	},
+    {
+		"id": "game1Text14",
+		"english": "Either Pair",
+		"chinese": "Either Pair"
+	},
+    {
+		"id": "game2Text1",
+		"english": "DRAGON TIGER",
+		"chinese": "DRAGON TIGER"
+	},
+    {
+		"id": "game2Text2",
+		"english": "Dragon Tiger is basically a two-card version of Baccarat and is about as simple as gambling gets. To be more specific, 2 cards are drawn, one to the Dragon and one to the Tiger. The players bet on which one will be higher. This game is easy to play and every player will understand it. Based in Asia zone in our Romanian studio, this game offers the excitement and joys of this popular Asian game to your players",
+		"chinese": "Dragon Tiger is basically a two-card version of Baccarat and is about as simple as gambling gets. To be more specific, 2 cards are drawn, one to the Dragon and one to the Tiger. The players bet on which one will be higher. This game is easy to play and every player will understand it. Based in Asia zone in our Romanian studio, this game offers the excitement and joys of this popular Asian game to your players"
+	},
+    {
+		"id": "game2Text3",
+		"english": "Bet options & Payouts",
+		"chinese": "Bet options & Payouts"
+	},
+    {
+		"id": "game2Text4",
+		"english": "Standard bet options",
+		"chinese": "Standard bet options"
+	},
+    {
+		"id": "game2Text5",
+		"english": "Dragon",
+		"chinese": "Dragon"
+	},
+    {
+		"id": "game2Text6",
+		"english": "Tie",
+		"chinese": "Tie"
+	},
+    {
+		"id": "game2Text7",
+		"english": "Tiger",
+		"chinese": "Tiger"
+	},
+    {
+		"id": "game2Text8",
+		"english": "Side bets",
+		"chinese": "Side bets"
+	},
+    {
+		"id": "game2Text9",
+		"english": "Black",
+		"chinese": "Black"
+	},
+    {
+		"id": "game2Text10",
+		"english": "Red",
+		"chinese": "Red"
+	},
+    {
+		"id": "game2Text11",
+		"english": "Odd",
+		"chinese": "Odd"
+	},
+    {
+		"id": "game2Text12",
+		"english": "Even",
+		"chinese": "Even"
+	},
+    {
+		"id": "game3Text1",
+		"english": "THREE CARDS",
+		"chinese": "THREE CARDS"
+	},
+    {
+		"id": "game3Text2",
+		"english": "The game is divided into two major areas of Dragon and Phoenix, as well as Pair 8 or more included ( Three of a Kind , Straight Flush, Flush, Straight and Pair 9 - Pair A ). Compare the card type between Dragon and Phoenix to determine the winning side.",
+		"chinese": "The game is divided into two major areas of Dragon and Phoenix, as well as Pair 8 or more included ( Three of a Kind , Straight Flush, Flush, Straight and Pair 9 - Pair A ). Compare the card type between Dragon and Phoenix to determine the winning side."
+	},
+    {
+		"id": "game3Text3",
+		"english": "The game uses 52 cards (excluding Joker). Deal 3 cards to Dragon and Phoenix every game round. Compare the card type first, then compare the card value to decide win or lose if the card value is the same. If the card ranks and combination of the three cards between Dragon and Phoenix are the same, the result is a draw, bet amounts are returned.",
+		"chinese": "The game uses 52 cards (excluding Joker). Deal 3 cards to Dragon and Phoenix every game round. Compare the card type first, then compare the card value to decide win or lose if the card value is the same. If the card ranks and combination of the three cards between Dragon and Phoenix are the same, the result is a draw, bet amounts are returned."
+	},
+    {
+		"id": "game3Text4",
+		"english": "Bet options & Payouts",
+		"chinese": "Bet options & Payouts"
+	},
+    {
+		"id": "game3Text5",
+		"english": "Standard bet options",
+		"chinese": "Standard bet options"
+	},
+    {
+		"id": "game3Text6",
+		"english": "Dragon",
+		"chinese": "Dragon"
+	},
+    {
+		"id": "game3Text7",
+		"english": "Phoenix",
+		"chinese": "Phoenix"
+	},
+    {
+		"id": "game3Text8",
+		"english": "Side bets",
+		"chinese": "Side bets"
+	},
+    {
+		"id": "game3Text9",
+		"english": "Pair 8 or more",
+		"chinese": "Pair 8 or more"
+	},
+    {
+		"id": "game3Text10",
+		"english": "Any Triple",
+		"chinese": "Any Triple"
+	},
+    {
+		"id": "game3Text11",
+		"english": "Straight Flush",
+		"chinese": "Straight Flush"
+	},
+    {
+		"id": "game3Text12",
+		"english": "Flush",
+		"chinese": "Flush"
+	},
+    {
+		"id": "game3Text13",
+		"english": "Straight",
+		"chinese": "Straight"
+	},
+    {
+		"id": "game4Text1",
+		"english": "BULL BULL",
+		"chinese": "BULL BULL"
+	},
+    {
+		"id": "game4Text2",
+		"english": "The game is played with one standard card deck (52 card excluding Joker). After 5 cards are dealt to each hand, the cards are arranged in the best possible way into a set of 3 cards that are added up to a multiple of 10 and a set of the 2 remaining cards. The hand ranking is depending on the value of the set of 3 cards and 2 card.",
+		"chinese": "The game is played with one standard card deck (52 card excluding Joker). After 5 cards are dealt to each hand, the cards are arranged in the best possible way into a set of 3 cards that are added up to a multiple of 10 and a set of the 2 remaining cards. The hand ranking is depending on the value of the set of 3 cards and 2 card."
+	},
+    {
+		"id": "game4Text3",
+		"english": "Bet options & Payouts",
+		"chinese": "Bet options & Payouts"
+	},
+    {
+		"id": "game4Text4",
+		"english": "Odds of Win",
+		"chinese": "Odds of Win"
+	},
+    {
+		"id": "game4Text5",
+		"english": "Equal",
+		"chinese": "Equal"
+	},
+    {
+		"id": "game4Text6",
+		"english": "Double",
+		"chinese": "Double"
+	},
+    {
+		"id": "game4Text7",
+		"english": "Many",
+		"chinese": "Many"
+	},
+    {
+		"id": "game4Text8",
+		"english": "Odds of Lose",
+		"chinese": "Odds of Lose"
+	},
+    {
+		"id": "game4Text9",
+		"english": "Equal",
+		"chinese": "Equal"
+	},
+    {
+		"id": "game4Text10",
+		"english": "Double",
+		"chinese": "Double"
+	},
+    {
+		"id": "game4Text11",
+		"english": "Many",
+		"chinese": "Many"
+	},
+    {
+		"id": "game5Text1",
+		"english": "ROULETTE",
+		"chinese": "ROULETTE"
+	},
+    {
+		"id": "game5Text2",
+		"english": "This game includes inside and outside bets of classic Roulette, offering the excitement and joys of this popular Casino game to your players.",
+		"chinese": "This game includes inside and outside bets of classic Roulette, offering the excitement and joys of this popular Casino game to your players."
+	},
+    {
+		"id": "game5Text3",
+		"english": "After betting, the dealer spins a wheel in one direction, and spins a ball in the opposite direction around a circular track on the wheel’s circumference. When the ball eventually loses momentum and falls on the wheel and into one of 37 colored and numbered pockets on the wheel, it determines the winning number and color.",
+		"chinese": "After betting, the dealer spins a wheel in one direction, and spins a ball in the opposite direction around a circular track on the wheel’s circumference. When the ball eventually loses momentum and falls on the wheel and into one of 37 colored and numbered pockets on the wheel, it determines the winning number and color."
+	},
+    {
+		"id": "game5Text4",
+		"english": "Bet options & Payouts",
+		"chinese": "Bet options & Payouts"
+	},
+    {
+		"id": "game5Text5",
+		"english": "Main bets",
+		"chinese": "Main bets"
+	},
+    {
+		"id": "game5Text6",
+		"english": "Single",
+		"chinese": "Single"
+	},
+    {
+		"id": "game5Text7",
+		"english": "Split",
+		"chinese": "Split"
+	},
+    {
+		"id": "game5Text8",
+		"english": "Street",
+		"chinese": "Street"
+	},
+    {
+		"id": "game5Text9",
+		"english": "Three Numbers",
+		"chinese": "Three Numbers"
+	},
+    {
+		"id": "game5Text10",
+		"english": "Square",
+		"chinese": "Square"
+	},
+    {
+		"id": "game5Text11",
+		"english": "Four Numbers",
+		"chinese": "Four Numbers"
+	},
+    {
+		"id": "game5Text12",
+		"english": "Main bets",
+		"chinese": "Main bets"
+	},
+    {
+		"id": "game5Text13",
+		"english": "Line",
+		"chinese": "Line"
+	},
+    {
+		"id": "game5Text14",
+		"english": "Row",
+		"chinese": "Row"
+	},
+    {
+		"id": "game5Text15",
+		"english": "Column/Dozen",
+		"chinese": "Column/Dozen"
+	},
+    {
+		"id": "game5Text16",
+		"english": "Red/Black",
+		"chinese": "Red/Black"
+	},
+    {
+		"id": "game5Text17",
+		"english": "Odd/Even",
+		"chinese": "Odd/Even"
+	},
+    {
+		"id": "game5Text18",
+		"english": "High/Low",
+		"chinese": "High/Low"
+	},
+    {
+		"id": "game5Text19",
+		"english": "Side bets",
+		"chinese": "Side bets"
+	},
+    {
+		"id": "game5Text20",
+		"english": "Zero Spiel",
+		"chinese": "Zero Spiel"
+	},
+    {
+		"id": "game5Text21",
+		"english": "Series 0/2/3",
+		"chinese": "Series 0/2/3"
+	},
+    {
+		"id": "game5Text22",
+		"english": "Orphans",
+		"chinese": "Orphans"
+	},
+    {
+		"id": "game5Text23",
+		"english": "Series 5/8",
+		"chinese": "Series 5/8"
+	},
+    {
+		"id": "game6Text1",
+		"english": "MONEY WHEEL",
+		"chinese": "MONEY WHEEL"
+	},
+    {
+		"id": "game6Text2",
+		"english": "The game is played with one standard card deck (52 card excluding Joker). After 5 cards are dealt to each hand, the cards are arranged in the best possible way into a set of 3 cards that are added up to a multiple of 10 and a set of the 2 remaining cards. The hand ranking is depending on the value of the set of 3 cards and 2 cards.",
+		"chinese": "The game is played with one standard card deck (52 card excluding Joker). After 5 cards are dealt to each hand, the cards are arranged in the best possible way into a set of 3 cards that are added up to a multiple of 10 and a set of the 2 remaining cards. The hand ranking is depending on the value of the set of 3 cards and 2 cards."
+	},
+    {
+		"id": "game6Text3",
+		"english": "Bet options & Payouts",
+		"chinese": "Bet options & Payouts"
+	},
+    {
+		"id": "game6Text4",
+		"english": "Number on Wheel",
+		"chinese": "Number on Wheel"
+	},
+    {
+		"id": "game6Text5",
+		"english": "Pays",
+		"chinese": "Pays"
+	},
+    {
+		"id": "game6Text6",
+		"english": "Number on Wheel",
+		"chinese": "Number on Wheel"
+	},
+    {
+		"id": "game6Text7",
+		"english": "Pays",
+		"chinese": "Pays"
+	},
+    {
+		"id": "game6Text8",
+		"english": "(Betting Area)X10",
+		"chinese": "(Betting Area)X10"
+	},
+    {
+		"id": "btnContactText",
+		"english": "Contact",
+		"chinese": "联系我们"
+	}
+	
+	
+
+]
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+	
+	
+	
+	
+	
+	
+ 	
+	
+	

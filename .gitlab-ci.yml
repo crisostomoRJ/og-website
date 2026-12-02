@@ -1,0 +1,14 @@
+stages:
+    - deploy
+
+deploy-staging:
+    image: alpine:3.16
+    stage: deploy
+    before_script:
+        - echo start
+    script:
+        - 'command -v ssh-agent >/dev/null || ( apk add openssh )'
+        - eval $(ssh-agent -s)
+        - echo "$SSH_PRIVATE_KEY" > key.pem
+        - chmod 600 key.pem
+        - ssh -i key.pem $SSH_USER@$SSH_HOST -p $SSH_PORT -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null "cd /opt/projects/rj/og-promotion-v2 && echo "$SSH_USER_PASS" | sudo -S git pull origin development"

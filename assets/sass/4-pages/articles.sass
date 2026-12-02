@@ -1,0 +1,308 @@
+.section-news,.section-partners
+  // min-height: 100vh
+  // background: url(../img/main-bg.png) center center no-repeat
+  // background-size: cover
+  // padding: 100px 0px
+  padding: 150px 0px
+  text-align: center
+
+  .title
+    // margin-bottom: 40px
+    margin-bottom: 10px
+
+  .sub-title
+    margin-bottom: 10px
+
+  .news-ul
+    display: flex
+    justify-content: center
+    // margin: 60px 0px 80px
+    margin: 50px 0px 150px
+    padding: 0px
+
+    li a 
+      display: block
+
+  .partners
+    margin: auto
+    width: fit-content
+    background: rgb(255 255 255 / 20%)
+    border-radius: 10px
+    padding: 20px
+    margin-top: 50px
+    box-shadow: 0px 5px 20px 5px rgb(0 0 0 / 35%)
+    max-width: calc(100% - 80px)
+
+    img
+      max-width: 100%
+
+.article-carousel
+  margin-top: 50px
+  margin-bottom: 80px
+
+  .article-slick
+    .slick-prev, .slick-next
+      background: transparent
+      opacity: 1
+      width: 10vw
+      height: 100%
+      z-index: 2
+      transition: all 250ms ease-in-out
+
+      &::before
+        content: ""
+        opacity: 1
+        width: 50px
+        height: 50px
+        background: url(../img/icon-caret.svg) center center no-repeat
+        background-size: contain
+        position: absolute
+        left: 50%
+        top: 50%
+        opacity: 0.5
+        transition: all 250ms ease-in-out
+      
+      &:hover::before
+        opacity: 1
+
+    .slick-prev
+      left: 20px
+      opacity: 0
+
+      &::before
+        transform: translate(-50%, -50%) rotate(-90deg)
+
+    .slick-next
+      right: 20px
+      opacity: 0
+
+      &::before
+        transform: translate(-50%, -50%) rotate(90deg)
+
+    .slick-slide
+      opacity: 0.5
+
+      &.slick-current
+        opacity: 1
+    a
+      display: block
+      width: 45vw
+
+      img
+        width: 100%
+
+
+    &:hover
+
+      .slick-prev
+        left: 0
+        opacity: 1
+
+      .slick-next
+        right: 0
+        opacity: 1
+
+  .slick-dots 
+    bottom: -40px
+
+    li 
+      button::before
+        content: ""
+        background: #FFFFFF
+        width: 10px
+        height: 10px
+        border-radius: 20px
+        position: absolute
+        left: 50%
+        top: 50%
+        transform: translate(-50%, -50%)  
+        opacity: 1
+
+      &.slick-active
+        button::before
+          background: $primary
+
+
+.section-articles
+  min-height: 100vh
+  // background: url(../img/main-bg.png) center center no-repeat
+  // background-size: cover
+  padding: 260px 0px 100px
+
+  .article-ul
+    padding: 0px
+    margin: 50px auto 0px
+    display: flex
+    flex-wrap: wrap
+    width: 100%
+    max-width: 1400px
+    list-style: none
+    
+    li
+      padding: 25px
+
+      a
+        display: block
+        width: 300px
+        border-radius: 10px
+        overflow: hidden
+        box-shadow: 0px 5px 15px rgb(0 0 0 / 50%)
+        // background: #FFFFFF
+        text-decoration: none
+        font-family: $fontFamAlt
+        transition: all 250ms ease-in-out
+
+        .article-img
+          position: relative
+          width: 100%
+          // padding-top: 90%
+          overflow: hidden
+
+          img
+            // position: absolute
+            // left: 0
+            // right: 0
+            // top: 0
+            // bottom: 0
+            // object-fit: cover
+            // object-position: top
+            width: 100%
+            height: 100%
+            transition: all 250ms ease-in-out
+          
+        .article-bottom
+          padding: 20px
+          background: #FFFFFFFF
+
+          h1
+            color: $black
+            font-size: 18px
+            font-weight: bold
+            height: 22px
+            overflow: hidden
+            text-overflow: ellipsis
+            white-space: pre
+
+          p
+            margin: 0px
+            font-size: 14px
+            color: $gray
+            display: -webkit-box
+            height: 88px
+            -webkit-line-clamp: 4
+            -webkit-box-orient: vertical
+            overflow: hidden
+
+        &:hover
+          box-shadow: 0px 5px 25px 5px rgb(254 66 1 / 75%)
+          transform: translateY(-10px)
+
+          .article-img img
+            transform: scale(1.1)
+            
+
+.article-page
+  background: #FFFFFF
+
+  header:not(.wl-header) 
+    .nav-bottom .nav ul li 
+      &::after
+        background: $black
+
+      a:not(.inner-nav)
+       color: $black
+
+    .nav-top .nav-right ul li span
+      color: $black
+
+      &:hover
+        color: $primary
+
+  .dropdown-toggle::after,.custom-dropdown::after
+    border-top: 0.3em solid $black
+
+  header.scrolled:not(.wl-header)
+    background: #FFFFFF
+
+  .title
+    color: $black
+    padding: 0px 40px
+    width: 100%
+    max-width: 1000px
+    margin: auto
+    font-size: 44px
+
+  .sub-title
+    color: $black
+    padding: 0px 40px
+    width: 100%
+    max-width: 1000px
+    margin: auto
+    font-size: 32px
+    line-height: 42px
+
+  .article-content
+    padding: 0px 40px
+    width: 100%
+    max-width: 1000px
+    margin: auto
+
+    > *
+      font-size: 16px
+      font-family: $fontFamAlt
+      margin-bottom: 0px
+      display: block
+      word-break: break-all
+    
+    strong
+      font-size: 20px
+      display: block
+
+  table
+    width: 100%
+    display: table!important
+
+    thead
+      tr
+        background: #3A54B4
+
+        th
+          color: #FFFFFF
+    
+    th,td
+      padding: 4px 8px
+      vertical-align: middle
+    
+    tr:nth-child(even)
+      background: #efeff0
+
+
+
+
+// @media only screen and (max-width: 520px)
+@media only screen and (max-width: 1400px)
+  .article-carousel .article-slick a
+    width: 70vw
+
+@media only screen and (max-width: 600px)
+  .article-carousel .article-slick a
+    width: calc(100vw - 100px)
+
+@media only screen and (max-width: 1260px)
+  .section-news   
+    padding: 75px 0px
+
+    .news-ul
+      display: block
+
+      li a
+        display: block  
+        width: fit-content  
+        margin: auto  
+
+    .partners
+      width: calc(100vw - 80px)
+      margin-top: 20px
+      
+      img
+        width: 100%

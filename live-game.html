@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Oriental Games" />
+    <meta property="og:description" content="PLAY WITH MILLIONS OF PLAYERS!" />
+    <meta property="og:image" content="assets/img/og-preview.jpg" />
+    <title>Oriental Games</title>
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="assets/sass/main.css">
+  </head>
+  <body class="live-game-body">
+    <header>
+      <div class="nav-container">
+        <div class="nav-top">
+          <a href="/" class="logo"><img src="assets/img/logo.png" alt=""></a>
+          <div class="nav-right">
+            <ul>
+              <li><span class="header-contact">Contact Us</span></li>
+              <li><a href="mailto:someone@example.com" target="_blank"><img src="assets/img/header-contact-1.png" alt=""><img class="active" src="assets/img/header-contact-1-active.png" alt=""></a></li>
+              <li><a href="http://line.me/ti/p/~ogmarketing888" target="_blank"><img src="assets/img/header-contact-2.png" alt=""><img class="active" src="assets/img/header-contact-2-active.png" alt=""></a></li>
+              <li><a href="https://telegram.me/ogsalesteam" target="_blank"><img src="assets/img/header-contact-3.png" alt=""><img class="active" src="assets/img/header-contact-3-active.png" alt=""></a></li>
+              <li><a href="skype:live:.cid.edd4725f49b05892?chat" target="_blank"><img src="assets/img/header-contact-4.png" alt=""><img class="active" src="assets/img/header-contact-4-active.png" alt=""></a></li>
+              <!-- <li><a href="weixin://dl/chat?test" target="_blank"><img src="assets/img/header-contact-5.png" alt=""><img class="active" src="assets/img/header-contact-5-active.png" alt=""></a></li> -->
+            </ul>
+            <div class="dropdown dropdown-lang">
+              <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown"
+                aria-haspopup="true" aria-expanded="false">
+                <span class="cn"><img id="langImage" src="assets/img/img_flag-english.png" alt=""></span>
+              </button>
+              <div class="dropdown-menu lang-menu" aria-labelledby="dropdownMenuButton">
+                <button class="dropdown-item" id="english" type="button"><img src="assets/img/img_flag-english.png"
+                    alt=""></button>
+                <button class="dropdown-item" id="chinese" type="button"><img src="assets/img/img_flag-chinese.png"
+                    alt=""></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nav-bottom">
+          <div class="nav">
+            <ul>
+              <li><a href="/" class="lang" id="nav0">Home</a></li>
+              <li>
+                <div class="custom-dropdown">
+                  <a href="/#section2" class="lang active" id="nav1">Products</a>
+                  <div class="dropdown-content">
+                    <a href="/live-game.html" class="inner-nav lang" id="nav7">Live Game</a>
+                    <a href="/wl-solutions.html" class="inner-nav lang" id="nav8">White Label</a>
+                    <a href="/api-integration.html" class="inner-nav lang" id="nav9">API Intergration</a>
+                    <a href="/customized-studio.html" class="inner-nav lang" id="nav10">Custom Studios</a>
+                  </div>
+                </div>
+              </li>
+              <li><a href="/#section3" class="lang" id="nav2">Services</a></li>
+              <li><a href="/#section4" class="lang" id="nav3">Promotions</a></li>
+              <li><a href="/#section5" class="lang" id="nav4">Articles</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="mobile-header">
+        <a href="/" class="logo"><img src="assets/img/logo.png" alt=""></a>
+        <a href="#" class="toggle-nav-mobile"><img src="assets/img/icon-menu.png" alt=""></a>
+      </div>
+    </header>
+    <div id="preloader"></div>
+    <section class="section-live">
+      <h1 class="title lang" id="liveText1">OG LIVE GAME</h1>
+      <!-- <p class="sub-title blue-text">Oriental Game uses cutting-edge technology to provide exceptional gaming experience.<br>OG Live provides high-quality games that feature live dealers and are uniquely designed for the Asian market.</p> -->
+      <div class="live-center">
+        <img src="assets/img/live-center.png" alt="">
+        <div class="live-feat-container">
+          <div class="live-left">
+            <div class="live-feat">
+              <div><img src="assets/img/liveGame_ico1.png" alt=""></div>
+              <p class="lang" id="liveText2">Multiple front-end docking options</p>
+            </div>
+            <div class="live-feat">
+              <div><img src="assets/img/liveGame_ico2.png" alt=""></div>
+              <p class="lang" id="liveText3">Multiple currency support</p>
+            </div>
+          </div>
+          <div class="live-right">
+            <div class="live-feat">
+              <div><img src="assets/img/liveGame_ico3.png" alt=""></div>
+              <p class="lang" id="liveText4">Seamless wallet system</p>
+            </div>
+            <div class="live-feat">
+              <div><img src="assets/img/liveGame_ico4.png" alt=""></div>
+              <p class="lang" id="liveText5">Multi-lingual live dealers</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="sub-mini lang" id="">Oriental Game uses cutting-edge technology to provide exceptional gaming experience. OG Live provides high-quality games that feature live dealers and are uniquely designed for the Asian market.</p>
+      <br>
+      <p class="sub-mini lang" id="">As a leading provider of live casino games in the Philippines and in the Asian market, Oriental Game showcases the best game portfolio offering for operators and customers. Mainly composed of European and Asian casino games, our offerings exude a real casino experience that players will surely enjoy, anytime and anywhere. They are available in multiple languages and are conducted at a state-of-the-art studio in the Philippines through our 24/7 live streaming technology and are under the supervision of our professional dealers and pit bosses. Indeed, our list of games is a testament to our full commitment of ensuring that our partnerships with clients and operators enables them to empower their respective businesses.</p>
+    </section>
+    <section class="section-live-game">
+      <div class="row">
+        <div class="col-6">
+          <div class="game-info">
+            <h1 class="lang" id="game1Text1">BACCARAT</h1>
+            <p class="lang" id="game1Text2">Baccarat is one of the oldest and most popular games in casinos all over the world. It is especially popular among high rollers and asian gamblers. Although the game seems serious and elegant, it is one of the easiest games to master. Based in our flagship studio in Romania, this game offers excitement and joys of the popular casino games to your players.</p>
+           </div>
+        </div>
+        <div class="col-6">
+          <div class="image-right">
+            <img src="assets/img/live-game-1.png" alt="">
+          </div>
+        </div>
+      </div>
+      <div class="table-container">
+        <p class="bop lang" id="game1Text3">Bet options & Payouts</p>
+        <div class="card-bet">
+          <p class="lang" id="game1Text4">Standard bet options</p>
+          <table>
+            <tbody>
+              <tr>
+                <td class="lang" id="game1Text5">Player</td>
+                <td>1:1</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game1Text6">Tie</td>
+                <td>8:1</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game1Text7">Banker</td>
+                <td>0:95:1</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card-bet">
+          <p class="lang" id="game1Text8">Side bets</p>
+          <table>
+            <tbody>
+              <tr>
+                <td class="lang" id="game1Text9">Player Pair</td>
+                <td>11:1</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game1Text10">Banker Pair</td>
+                <td>11:1</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game1Text11">Big</td>
+                <td>0:54:1</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game1Text12">Small</td>
+                <td>1:5:1</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game1Text13">Perfect Pair</td>
+                <td>25:1</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game1Text14">Either Pair</td>
+                <td>5:1</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    <section class="section-live-game">
+      <div class="row">
+        <div class="col-6">
+          <div class="game-info">
+            <h1 class="lang" id="game2Text1">DRAGON TIGER</h1>
+            <p class="lang" id="game2Text2">Dragon Tiger is basically a two-card version of Baccarat and is about as simple as gambling gets. To be more specific, 2 cards are drawn, one to the Dragon and one to the Tiger. The players bet on which one will be higher. This game is easy to play and every player will understand it.  Based in Asia zone in our Romanian studio, this game offers the excitement and joys of this popular Asian game to your players.</p>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="image-right">
+            <img src="assets/img/live-game-2.png" alt="">
+          </div>
+        </div>
+      </div>
+      <div class="table-container">
+        <p class="bop lang" id="game2Text3">Bet options & Payouts</p>
+        <div class="card-bet">
+          <p class="lang" id="game2Text4">Standard bet options</p>
+          <table>
+            <tbody>
+              <tr>
+                <td class="lang" id="game2Text5">Dragon</td>
+                <td>1:1</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game2Text6">Tie</td>
+                <td>8:1</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game2Text7">Tiger</td>
+                <td>1:1</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card-bet">
+          <p class="lang" id="game2Text8">Side bets</p>
+          <table>
+            <tbody>
+              <tr>
+                <td class="lang" id="game2Text9">Black</td>
+                <td>1:0.9</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game2Text10">Red</td>
+                <td>1:0.9</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game2Text11">Odd</td>
+                <td>1:0.75</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game2Text12">Even</td>
+                <td>1:1.05</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    <section class="section-live-game">
+      <div class="row">
+        <div class="col-6">
+          <div class="game-info">
+            <h1 class="lang" class="lang" id="game3Text1">THREE CARDS</h1>
+            <p class="lang" id="game3Text2">The game is divided into two major areas of Dragon and Phoenix, as well as Pair 8 or more included ( Three of a Kind , Straight Flush, Flush, Straight and Pair 9 - Pair A ). Compare the card type between Dragon and Phoenix to determine the winning side.</p>
+            <p class="lang" id="game3Text3">The game uses 52 cards (excluding Joker). Deal 3 cards to Dragon and Phoenix every game round. Compare the card type first, then compare the card value to decide win or lose if the card value is the same. If the card ranks and combination of the three cards between Dragon and Phoenix are the same, the result is a draw, bet amounts are returned.</p>
+           </div>
+        </div>
+        <div class="col-6">
+          <div class="image-right">
+            <img src="assets/img/live-game-3.png" alt="">
+          </div>
+        </div>
+      </div>
+      <div class="table-container">
+        <p class="bop lang" id="game3Text4">Bet options & Payouts</p>
+        <div class="card-bet">
+          <p class="lang" id="game3Text5">Standard bet options</p>
+          <table>
+            <tbody>
+              <tr>
+                <td class="lang" id="game3Text6">Dragon</td>
+                <td>1:0.95</td>
+              </tr>
+              <!-- <tr>
+                <td>Lucky</td>
+                <td>1:8</td>
+              </tr> -->
+              <tr>
+                <td class="lang" id="game3Text7">Phoenix</td>
+                <td>1:0.95</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card-bet">
+          <p class="lang" id="game3Text8">Side bets</p>
+          <table>
+            <tbody>
+              <tr>
+                <td class="lang" id="game3Text9">Pair 8 or more</td>
+                <td>1:2</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game3Text10">Any Triple</td>
+                <td>1:120</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game3Text11">Straight Flush</td>
+                <td>1:100</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game3Text12">Flush</td>
+                <td>1:8</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game3Text13">Straight</td>
+                <td>1:7</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    <section class="section-live-game">
+      <div class="row">
+        <div class="col-6">
+          <div class="game-info">
+            <h1 class="lang" id="game4Text1">BULL BULL</h1>
+            <p class="lang" id="game4Text2">The game is played with one standard card deck (52 card excluding Joker). After 5 cards are dealt to each hand, the cards are arranged in the best possible way into a set of 3 cards that are added up to a multiple of 10 and a set of the 2 remaining cards. The hand ranking is depending on the value of the set of 3 cards and 2 card. </p>
+           </div>
+        </div>
+        <div class="col-6">
+          <div class="image-right">
+            <img src="assets/img/live-game-4.png" alt="">
+          </div>
+        </div>
+      </div>
+      <div class="table-container">
+        <p class="bop lang" id="game4Text3">Bet options & Payouts</p>
+        <div class="card-bet card-bb bb-vertical">
+          <table>
+            <thead>
+              <tr>
+                <th class="lang" id="game4Text4">Odds of Win</th>
+                <th>NB</th>
+                <th>B1</th>
+                <th>B2</th>
+                <th>B3</th>
+                <th>B4</th>
+                <th>B5</th>
+                <th>B6</th>
+                <th>B7</th>
+                <th>B8</th>
+                <th>B9</th>
+                <th>BB</th>
+                <th>5P</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="lang" id="game4Text5">Equal</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game4Text6">Double</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:1.90</td>
+                <td>1:1.90</td>
+                <td>1:1.90</td>
+                <td>1:2.85</td>
+                <td>1:4.75</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game4Text7">Many</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:1.9</td>
+                <td>1:2.85</td>
+                <td>1:3.8</td>
+                <td>1:4.75</td>
+                <td>1:5.7</td>
+                <td>1:6.65</td>
+                <td>1:7.60</td>
+                <td>1:8.55</td>
+                <td>1:9.50</td>
+                <td>1:10.45</td>
+              </tr>
+            </tbody>
+          </table>
+          <br>
+          <table>
+            <thead>
+              <tr>
+                <th class="lang" id="game4Text8">Odds of Lose</th>
+                <th>NB</th>
+                <th>B1</th>
+                <th>B2</th>
+                <th>B3</th>
+                <th>B4</th>
+                <th>B5</th>
+                <th>B6</th>
+                <th>B7</th>
+                <th>B8</th>
+                <th>B9</th>
+                <th>BB</th>
+                <th>5P</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="lang" id="game4Text9">Equal</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game4Text10">Double</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:2</td>
+                <td>1:2</td>
+                <td>1:2</td>
+                <td>1:3</td>
+                <td>1:5</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game4Text11">Many</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:2</td>
+                <td>1:3</td>
+                <td>1:4</td>
+                <td>1:5</td>
+                <td>1:6</td>
+                <td>1:7</td>
+                <td>1:8</td>
+                <td>1:9</td>
+                <td>1:10</td>
+                <td>1:11</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card-bet card-bb bb-horizontal">
+          <table>
+            <thead>
+              <th class="lang" id="game4Text4">Odds of Win</th>
+              <th class="lang" id="game4Text5">Equal</th>
+              <th class="lang" id="game4Text6">Double</th>
+              <th class="lang" id="game4Text7">Many</th>
+            </thead>
+            <tbody>
+              <tr>
+                <td>NB</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+              </tr>
+              <tr>
+                <td>B1</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+              </tr>
+              <tr>
+                <td>B2</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:1.9</td>
+              </tr>
+              <tr>
+                <td>B3</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:2.85</td>
+              </tr>
+              <tr>
+                <td>B4</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:3.8</td>
+              </tr>
+              <tr>
+                <td>B5</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:4.75</td>
+              </tr>
+              <tr>
+                <td>B6</td>
+                <td>1:0.95</td>
+                <td>1:0.95</td>
+                <td>1:5.7</td>
+              </tr>
+              <tr>
+                <td>B7</td>
+                <td>1:0.95</td>
+                <td>1:1.90</td>
+                <td>1:6.65</td>
+              </tr>
+              <tr>
+                <td>B8</td>
+                <td>1:0.95</td>
+                <td>1:1.90</td>
+                <td>1:7.60</td>
+              </tr>
+              <tr>
+                <td>B9</td>
+                <td>1:0.95</td>
+                <td>1:1.90</td>
+                <td>1:8.55</td>
+              </tr>
+              <tr>
+                <td>BB</td>
+                <td>1:0.95</td>
+                <td>1:2.85</td>
+                <td>1:9.50</td>
+              </tr>
+              <tr>
+                <td>5P</td>
+                <td>1:0.95</td>
+                <td>1:4.75</td>
+                <td>1:10.45</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card-bet card-bb bb-horizontal">
+          <table>
+            <thead>		
+              <th class="lang" id="game4Text8">Odds of Lose</th>
+              <th class="lang" id="game4Text9">Equal</th>
+              <th class="lang" id="game4Text10">Double</th>
+              <th class="lang" id="game4Text11">Many</th>
+            </thead>
+            <tbody> 
+              <tr>
+                <td>NB</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+              </tr>
+              <tr>
+                <td>B1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:1</td>
+              </tr>
+              <tr>
+                <td>B2</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:2</td>
+              </tr>
+              <tr>
+                <td>B3</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:3</td>
+              </tr>
+              <tr>
+                <td>B4</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:4</td>
+              </tr>
+              <tr>
+                <td>B5</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:5</td>
+              </tr>
+              <tr>
+                <td>B6</td>
+                <td>1:1</td>
+                <td>1:1</td>
+                <td>1:6</td>
+              </tr>
+              <tr>
+                <td>B7</td>
+                <td>1:1</td>
+                <td>1:2</td>
+                <td>1:7</td>
+              </tr>
+              <tr>
+                <td>B8</td>
+                <td>1:1</td>
+                <td>1:2</td>
+                <td>1:8</td>
+              </tr>
+              <tr>
+                <td>B9</td>
+                <td>1:1</td>
+                <td>1:2</td>
+                <td>1:9</td>
+              </tr>
+              <tr>
+                <td>BB</td>
+                <td>1:1</td>
+                <td>1:3</td>
+                <td>1:10</td>
+              </tr>
+              <tr>
+                <td>5P</td>
+                <td>1:1</td>
+                <td>1:5</td>
+                <td>1:11</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </section>
+    <section class="section-live-game">
+      <div class="row">
+        <div class="col-6">
+          <div class="game-info">
+            <h1 class="lang" id="game5Text1">ROULETTE</h1>
+            <p class="lang" id="game5Text2">This game includes inside and outside bets of classic Roulette, offering the excitement and joys of this popular Casino game to your players.</p>
+            <p class="lang" id="game5Text3">After betting, the dealer spins a wheel in one direction, and spins a ball in the opposite direction around a circular track on the wheel’s circumference. When the ball eventually loses momentum and falls on the wheel and into one of 37 colored and numbered pockets on the wheel, it determines the winning number and color.</p>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="image-right">
+            <img src="assets/img/live-game-5.png" alt="">
+          </div>
+        </div>
+      </div>
+      <div class="table-container tb-roulette">
+        <p class="bop lang" id="game5Text4">Bet options & Payouts</p>
+        <div class="card-bet">
+          <p class="lang" id="game5Text5">Main bets</p>
+          <table>
+            <tbody>
+              <tr>
+                <td class="lang" id="game5Text6">Single</td>
+                <td>1:35</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game5Text7">Split</td>
+                <td>1:17</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game5Text8">Street</td>
+                <td>1:11</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game5Text9">Three Numbers</td>
+                <td>1:11</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game5Text10">Square</td>
+                <td>1:8</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game5Text11">Four Numbers</td>
+                <td>1:8</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card-bet">
+          <p class="lang" id="game5Text12">Main bets</p>
+          <table>
+            <tbody>
+              <tr>
+                <td class="lang" id="game5Text13">Line</td>
+                <td>1:5</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game5Text14">Row</td>
+                <td>1:2</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game5Text15">Column/Dozen</td>
+                <td>1:2</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game5Text16">Red/Black</td>
+                <td>1:1</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game5Text17">Odd/Even</td>
+                <td>1:1</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game5Text18">High/Low</td>
+                <td>1:1</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card-bet">
+          <p class="lang" id="game5Text19">Side bets</p>
+          <table>
+            <tbody>
+              <tr>
+                <td class="lang" id="game5Text20">Zero Spiel</td>
+                <td>(0,3), (12,15), 26, (32,35)</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game5Text21">Series 0/2/3</td>
+                <td>(0,3,2), (4,7), (12,15), (18,21), <br>(19,22), (25,26,28,29), (32,35)</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game5Text22">Orphans</td>
+                <td>1, (6,9), (14,17), (17,20), (31,34)</td>
+              </tr>
+              <tr>
+                <td class="lang" id="game5Text23">Series 5/8</td>
+                <td>(5,8), (10,11), (13,16), (23,24), <br>(27,30), (33,36)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    <section class="section-live-game">
+      <div class="row">
+        <div class="col-6">
+          <div class="game-info">
+            <h1 class="lang" id="game6Text1">MONEY WHEEL</h1>
+            <p class="lang" id="game6Text2">The game is played with one standard card deck (52 card excluding Joker). After 5 cards are dealt to each hand, the cards are arranged in the best possible way into a set of 3 cards that are added up to a multiple of 10 and a set of the 2 remaining cards. The hand ranking is depending on the value of the set of 3 cards and 2 cards.</p>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="image-right">
+            <img src="assets/img/live-game-6.png" alt="">
+          </div>
+        </div>
+      </div>
+      <div class="table-container">
+        <p class="bop lang" id="game6Text3">Bet options & Payouts</p>
+        <div class="card-bet">
+          <table>
+            <thead>
+              <tr>
+                <th class="lang" id="game6Text4">Number on Wheel</th>
+                <th class="lang" id="game6Text5">Pays</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>1:1</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>1:2</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>1:5</td>
+              </tr>
+              <tr>
+                <td>10</td>
+                <td>1:10</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card-bet">
+          <table>
+            <thead>
+              <tr>
+                <th class="lang" id="game6Text6">Number on Wheel</th>
+                <th class="lang" id="game6Text7">Pays</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>20</td>
+                <td>1:20</td>
+              </tr>
+              <tr>
+                <td>財 (40)</td>
+                <td>1:40</td>
+              </tr>
+              <tr>
+                <td>10X</td>
+                <td class="lang" id="game6Text8">(Betting Area)X10</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </section>
+    <button class="btn" id="btnContact"><span class="lang" id="btnContactText">Contact</span><img src="assets/img/icon-contact-side.png" alt=""></button>
+    <div class="contact-us">
+      <div class="contact-header">
+        <p>Please fill up your contact info so we can reach you soon.</p>
+        <button class="btn-contact-close">×</button>
+      </div>
+      <div class="contact-body">
+        <form action="https://formsubmit.co/marketing@orientalgame.com" method="POST">
+          <div class="form-group">
+            <label for="" id="contactText2" class="lang">What is your brand name?</label>
+            <input type="text" class="form-control lang-form" id="contactBrandName" name="Brand" placeholder="(Option)">
+          </div>
+          <div class="form-group">
+            <label for="" id="contactText3" class="lang">Remarks</label>
+            <input type="text" class="form-control lang-form" id="ContactRemarks" name="Remarks" placeholder="(Option)">
+          </div>
+          <div class="form-group">
+            <label for="" id="contactText4" class="lang">Email / Wechat / TG</label>
+            <input type="text" class="form-control lang-form" id="ContactEmail" name="Email/Wechat/TG" placeholder="" required>
+          </div>
+          <div class="form-group">
+            <textarea type="email" class="form-control lang-form" id="ContactMessage" name="Message" rows="3"
+              placeholder="Enter Message" required></textarea>
+          </div>
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input id="thankyou" type="hidden" name="_next" value="">
+          <input type="hidden" name="_subject" value="Oriental Game Form Submitted">
+          <button type="submit" class="btn btn-contact-submit lang" id="submit_form">Submit</button>
+        </form>
+      </div>
+    </div>
+     <div class="floating-btn-container">
+      <button class="btn" id="btnScrollToTop"><img src="assets/img/icon-caret.svg" alt=""></button>
+      <!-- <button class="btn" id="btnOpenChat"><img src="assets/img/icon-chat.png" alt=""></button> -->
+    </div>
+    <!--<div class="chatbox">
+      <div class="chat-header">
+        <div class="chat-head-left">
+          <span class="chat-img"><img src="assets/img/logo.png" alt=""></span>
+          <div>
+            <p>Let's Chat!</p>
+            <span>Online</span>
+          </div>
+        </div>
+        <button class="btn-chat-close"><img src="assets/img/icon-caret.svg" alt=""></button>
+      </div>
+      <ul class="chat-ul">
+        <li class="chat-time">Today at 12:31</li>
+        <li class="chat-support"><span>Hi There! Welcome to Oriental Game. Let me know what products and services are you interested with. Our sales representative will get back to you shortly.</span></li>
+        <li class="chat-user"><span>Hello! I would like to inquire about your game.</span></li>
+        <li class="chat-user"><span>Thanks</span></li>
+        <li class="chat-support"><span>Typing ...</span></li>
+      </ul>
+      <div class="chat-footer">
+        <textarea class="chat-input" name="" id="" cols="30" rows="1" placeholder="Type your message here"></textarea>
+        <button class="btn btn-send"><img src="assets/img/icon-send.png" alt=""></button>
+      </div>
+    </div> -->
+    <script src="//code.tidio.co/eazswe7r0z9dhhnjfbp75trs495hps8i.js" async></script>
+  </body>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="assets/js/main.js"></script>
+</html>

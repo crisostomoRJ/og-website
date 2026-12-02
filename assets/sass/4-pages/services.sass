@@ -1,0 +1,247 @@
+.section-services
+  // background: url(../img/main-bg.png) center center no-repeat
+  // background-size: cover
+  text-align: center
+  padding: 100px 0px
+  padding: 150px 0px
+  // min-height: 100vh
+
+  .title
+    // margin-bottom: 70px
+    margin-bottom: 130px
+
+
+  .services-ul
+    list-style: none
+    display: flex
+    justify-content: center
+    // margin: 20px auto 0px
+    margin: 50px auto 0px
+    padding: 0px
+    position: relative
+    width: 500px
+
+    li
+      .services-card
+        display: flex
+        flex-direction: column
+        align-items: center
+
+        .services-icon
+          width: 125px
+          height: 100px
+          background: #175097
+          border-radius: 10px
+          position: relative
+          margin-bottom: 20px
+
+          img
+            position: absolute
+            left: 50%
+            top: 50%
+            transform: translate(-50%,-50%)
+
+        .services-content
+          width: 335px
+
+          p
+            color: $blue
+            // color: $black
+            font-family: $fontFamAlt
+            margin-bottom: 5px
+            font-size: 18px
+            font-weight: 600
+            margin-bottom: 20px
+
+          span
+            color: #FFFFFF
+            // color: $gray
+            font-size: 12px
+            line-height: 140%
+            display: block
+            font-family: $fontFamAlt
+
+        &.services-left
+          flex-direction: row-reverse
+          position: absolute
+
+          .services-icon
+            margin-bottom: 0px
+            margin-left: 20px
+
+          .services-content
+
+            p,span
+              text-align: right
+
+
+        &.services-right
+          flex-direction: row
+          position: absolute
+
+          .services-icon
+            margin-bottom: 0px
+            margin-right: 20px
+
+          .services-content
+
+            p,span
+              text-align: left
+
+        &.services-1
+          right: 580px
+          top: -330px
+
+          .services-content
+            width: 245px
+
+        &.services-2
+          right: 500px
+          top: -110px
+
+          .services-content
+            width: 255px
+
+        &.services-4
+          left: 500px
+          top: -110px
+
+          .services-content
+            width: 355px
+
+        &.services-5
+          left: 580px
+          top: -330px
+
+
+//=======================================================MEDIA QUERY============================================
+//=======================================================MEDIA QUERY============================================
+// @media only screen and (max-width: 1440px)
+@media only screen and (max-width: 1700px)
+  .section-services
+    .title
+      margin-bottom: 90px
+
+    .services-center
+      width: 400px
+
+    .services-ul 
+      margin: 30px auto 0px
+
+      li .services-card
+        &.services-left,&.services-right
+          height: 140px
+
+        &.services-1
+          right: 530px
+          top: -330px
+
+          .services-content
+            width: 215px
+
+        &.services-2
+          right: 450px
+          top: -110px
+
+          .services-content
+            width: 255px
+
+        &.services-4
+          left: 450px
+          top: -110px
+
+          .services-content
+            width: 300px
+
+        &.services-5
+          left: 530px
+          top: -330px
+
+@media only screen and (max-width: 1400px)
+  .section-services 
+    .services-center
+      width: 350px
+
+    .services-ul
+      width: 530px
+
+      li .services-card 
+        .services-content
+          width: 200px!important
+
+        .services-icon 
+          width: 110px
+          height: 90px
+
+@media only screen and (max-width: 1200px)
+  .section-services 
+    padding: 75px 0px
+
+    .title
+      margin-bottom: 70px
+    
+    .services-center
+      width: calc(100% - 40px)
+      max-width: 463px
+
+    .services-ul
+      max-width: 650px
+      flex-wrap: wrap
+      width: 100%
+
+      li
+        width: 50%
+
+        .services-card
+          position: relative !important
+          left: initial !important
+          right: initial !important
+          bottom: initial !important
+          top: initial !important
+          flex-direction: column!important
+          height: auto!important
+          text-align: center!important
+          margin-bottom: 40px
+
+          .services-icon
+            margin-bottom: 20px!important
+            margin-left: 0px!important
+
+          .services-content
+            width: 100%!important
+            padding: 0px 40px
+
+            p,span
+              text-align: center!important
+
+
+@media only screen and (max-width: 520px)
+  .section-services 
+    .services-ul
+      display: block
+      width: auto
+
+      li
+        width: 100%
+        
+        .services-card
+          position: relative !important
+          left: initial !important
+          right: initial !important
+          bottom: initial !important
+          top: initial !important
+          flex-direction: column!important
+          height: auto!important
+          text-align: center!important
+          margin-bottom: 40px
+
+          .services-icon
+            margin-bottom: 20px!important
+            margin-left: 0px!important
+
+          .services-content
+            width: 100%!important
+            padding: 0px 40px
+
+            p,span
+              text-align: center!important

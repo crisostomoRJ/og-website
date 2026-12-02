@@ -1,0 +1,293 @@
+.wl-body
+  overflow-x: hidden
+  background: #FFFFFF
+
+  #preloader
+    background: #ff6600
+
+  header
+    background: #FF6600
+
+    &::after
+      content: ""
+      position: absolute
+      left: 0
+      top: 0
+      bottom: 0
+      width: 500px
+      background: url(../img/header-bg.png) center right no-repeat #FFFFFF
+      background-size: cover
+      z-index: -1
+
+    &::before
+      content: ""
+      position: absolute
+      right: 0
+      top: 0
+      bottom: 0
+      left: 500px
+      background: #FF6600
+      z-index: -1
+      
+      
+
+    .nav ul li a.active
+      color: #FEEA00
+    
+  section
+    background: #FFFFFF
+
+  .section-wl
+    padding: 110px 0px 0px
+    min-height: initial
+
+    .wl-video
+      width: 100%
+      height: auto
+      display: block
+
+  .section-wl-2
+    // min-height: 770px
+    position: relative
+    z-index: 2
+    overflow: initial
+    // display: flex
+    // justify-content: center
+    // align-items: center
+    // padding-top: 40%
+    background: transparent
+
+    .wl-2-wrapper 
+      // margin-top: -30px
+      position: absolute
+      left: 50%
+      top: 50%
+      transform: translate(-50%,-50%)
+      z-index: 2
+      padding: 70px 0px
+      width: 100%
+
+    p
+      font-weight: 400
+      font-size: 22px
+      line-height: 27px
+      text-align: center
+      color: #FFFFFF
+      padding: 0px 40px
+      width: 100%
+      max-width: 1360px
+      margin: auto
+      margin-bottom: 105px
+      font-family: $fontFamAlt
+
+    .wl-2-bg
+      // display: none
+      position: absolute
+      left: 50%
+      top: 50%
+      transform: translate(-50%,-50%)
+      width: calc(100% + 2px)
+      z-index: -1
+      min-width: 1626px
+      pointer-events: none
+
+    .wl-2-bg-size
+      display: block
+      width: 100%
+      min-height: 561px
+      object-fit: cover
+      position: relative
+      z-index: -2
+      pointer-events: none
+
+  .partners-ul
+    list-style: none
+    padding: 0px
+    margin: 0px auto
+    display: flex
+    justify-content: center
+    align-items: center
+    margin-bottom: 50px
+  
+  .btn-group-container
+    text-align: center
+
+    .btn + .btn
+      margin-left: 80px
+
+  .section-wl-3
+    background: url(../img/wl-3-bg.png) center center no-repeat #FFFFFF
+    background-size: cover
+    padding: 250px 0px 200px
+    padding-top: calc(6% + 100px)
+    // margin-top: -6%
+
+  .ul-wl-info
+    margin: 0px auto
+    list-style: none
+    display: flex
+    width: 100%
+    padding: 0px 40px
+    max-width: 1200px
+    flex-wrap: wrap
+    align-items: center
+    justify-content: space-between
+
+    li
+      text-align: center
+      margin-bottom: 70px
+      min-width: 360px
+
+      img
+        display: block
+        margin: auto
+        margin-bottom: 30px
+
+      p
+        font-family: $fontFamAlt
+        font-weight: 400
+        font-size: 30px
+        line-height: 39px
+        text-align: center
+        color: #FD6500
+        margin: 0px 
+
+//=======================================================MEDIA QUERY============================================
+//=======================================================MEDIA QUERY============================================
+// @media only screen and (max-width: 1440px)
+@media only screen and (max-width: 1250px)
+  .wl-body 
+    .partners-ul
+      max-width: 650px
+      width: 100%
+      flex-wrap: wrap
+      padding: 0px 40px
+
+    .section-wl-2 
+      .wl-2-wrapper
+        position: relative
+        top: initial
+        left: initial
+        transform: none
+    
+      .wl-2-bg-size
+        display: none
+      
+      .wl-2-bg
+        width: auto
+        height: calc(100% + 500px)
+
+@media only screen and (max-width: 1200px)
+  .wl-body 
+    .section-wl
+      padding-top: 87px
+
+    .ul-wl-info 
+      max-width: 930px
+
+      li 
+        margin-bottom: 50px   
+        min-width: 260px    
+        
+        p
+          font-size: 22px
+          line-height: 28px
+
+          
+
+  .wl-header 
+    padding: 15px 20px
+    width: 100vw
+    // display: flex
+
+    .nav ul li a:not(.inner-nav)
+      margin: 0px
+      padding: 0px 10px
+      font-size: 16px
+
+    .nav-container
+      position: fixed
+      width: 100vw
+      left: 0
+      right: 0
+      top: -100%
+      // background: rgb(255 255 255)
+      background: rgba(0, 0, 0, 0.75)
+      transition: top 500ms ease-in-out
+      flex-direction: column
+      padding: 20px
+      padding-top: 107px
+      z-index: -6
+
+      &.show-nav-m
+        top: 0
+
+      .logo
+        display: none
+
+      .nav-right
+        display: none
+
+    .mobile-header
+      display: flex
+
+
+@media only screen and (max-width: 875px)
+  .wl-body 
+    .ul-wl-info 
+      align-items: flex-start
+
+      li 
+        width: 50%
+
+
+@media only screen and (max-width: 760px)
+  .wl-body 
+    .section-wl-2 
+      p
+        margin-bottom: 60px
+        font-size: 18px
+
+      .wl-2-bg 
+        height: calc(100% + 530px)
+
+    .btn-group-container
+      .btn
+        display: block
+        margin: auto
+      
+      .btn + .btn
+        margin: auto
+        margin-top: 30px
+
+@media only screen and (max-width: 664px)
+.wl-body 
+    .section-wl-2 
+      p
+        font-size: 16px
+        line-height: 24px
+
+      .wl-2-bg 
+        height: calc(100% + 600px)
+
+@media only screen and (max-width: 630px)
+  .wl-body .ul-wl-info li 
+    width: 100%
+
+@media only screen and (max-width: 523px)
+  .wl-body .partners-ul li
+    width: 33.33%
+    
+    img
+      width: 100%
+
+  .wl-body .ul-wl-info li p 
+    padding: 0px 20px
+
+    br
+     display: none
+
+
+
+
+

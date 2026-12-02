@@ -1,52 +1,74 @@
 .section-landing
-  background: url(../img/main-bg.png) center center no-repeat
-  background-size: cover
+  // background: url(../img/main-bg.png) center center no-repeat
+  // background-size: cover
   text-align: center
-  padding-top: 200px
+  // padding-top: 200px
+  // padding-top: 160px
+  padding-top: 220px
+  min-height: 100vh
+  display: flex
+  flex-direction: column
+  justify-content: space-between
 
-  h1
-    color: #FFFFFF
-    font-weight: 600
-    font-size: 64px
-    letter-spacing: 2px
+  .landing-top
+    // padding: 30px 0px
+    padding: 30px 40px 0px
+    flex-grow: 1
+    display: flex
+    flex-direction: column
+    justify-content: center
+    align-items: center
 
-    span
-      position: relative
-      color: #0D1726
-      z-index: 1
+    h1
+      color: #FFFFFF
+      font-weight: 600
+      font-size: 64px
+      letter-spacing: 2px
 
-      &::after
-        content: ""
-        position: absolute
-        background: #FFA81A
-        width: 190px
-        height: 78px
-        left: 50%
-        top: 50%
-        transform: translate(-50%, -50%) rotateZ(5deg)
-        z-index: -1
-        border-radius: 10px
+      .yellow-box
+        position: relative
+        color: #0D1726
+        z-index: 1
 
-  p
-    color: #FFFFFF
-    font-size: 48px
-    font-weight: 400
-    margin-bottom: 80px
+        &::after
+          content: ""
+          position: absolute
+          background: #FFA81A
+          width: calc(100% + 16px)
+          height: 88px
+          left: 50%
+          top: 50%
+          transform: translate(-50%, -50%) rotateZ(3deg)
+          z-index: -1
+          border-radius: 10px
+
+    p
+      color: #FFFFFF
+      font-size: 48px
+      font-weight: 200  
+      letter-spacing: 2px 
+      margin-bottom: 50px
 
 
   .landing-components
-    // position: absolute
-    // left: 0
-    // right: 0
-    // bottom: 0
-    position: relative
-    margin-top: 50px
-    text-align: center
     background: url(../img/home-bg.png) center bottom no-repeat
+    background-size: cover
+    width: 100%
+    max-width: 1920px
+    margin: auto
+    position: relative
+    overflow: hidden
+    min-width: 580px  
+    position: relative  
+    // left: 50% 
+    // transform: translateX(-50%) 
 
     .landing-hand
       position: relative
       z-index: 2
+      width: 100%
+      // width: calc(100vw - 300px)
+      // max-width: 1253px
 
     .floating-contents
       position: absolute
@@ -58,38 +80,47 @@
 
       span
         position: absolute
-        left: 50%
-        top: 50%
-        transform: translate(-50%, -50%)
+        left: 0
+        right: 0
+        top: 0
+        bottom: 0
 
-        &.floating-1
-          margin-left: -780px
-
-        &.floating-2
-          margin-left: -646px
-          margin-top: 150px
-
-        &.floating-3
-          margin-left: -530px
-          margin-top: -200px
-
-        &.floating-4
-          margin-left: -380px
-          margin-top: -132px
-
-        &.floating-5
-          margin-left: 440px
-          margin-top: -120px
+        img
+          width: 100%
 
 
-        &.floating-6
-          margin-left: 620px
-          margin-top: -20px
 
-        &.floating-7
-          margin-left: 710px
-          margin-top: 170px
+//=======================================================MEDIA QUERY============================================
+//=======================================================MEDIA QUERY============================================
+// @media only screen and (max-width: 1440px)
+@media only screen and (max-width: 1700px)
+  .section-landing
+    .landing-top
+      h1
+        font-size: 54px
 
-        &.floating-8
-          margin-left: 780px
-          margin-top: -170px
+        .yellow-box::after
+          width: 190px
+          height: 70px
+
+
+@media only screen and (max-width: 580px)
+  .section-landing .landing-components
+    left: 50% 
+    transform: translateX(-50%) 
+
+@media only screen and (max-width: 520px)
+  .section-landing .landing-top 
+    h1
+      font-size: 44px
+      line-height: 58px
+
+      .yellow-box::after
+        width: 154px
+        height: 58px
+        transform: translate(-50%, -50%) rotateZ(3deg)
+
+    p
+      font-size: 38px
+      line-height: 48px
+
